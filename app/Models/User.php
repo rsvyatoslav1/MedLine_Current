@@ -17,10 +17,15 @@ use Laravel\Fortify\TwoFactorAuthenticatable;
 
 /**
  * @property int $id
- * @property string $name
+ * @property string $lastname
+ * @property string $firstname
+ * @property string|null $middlename
+ * @property string $tel
+ * @property string $login
  * @property string $email
  * @property Carbon|null $email_verified_at
  * @property string $password
+ * @property string|null $role
  * @property string|null $two_factor_secret
  * @property string|null $two_factor_recovery_codes
  * @property Carbon|null $two_factor_confirmed_at
